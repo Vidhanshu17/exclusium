@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: "Space Grotesk", sans-serif;
+    background-color: #FDF6E3;
+    color: #18181B;
+  }
+}
+
+@layer components {
+  .neo-card {
+    @apply rounded-2xl border-2 border-[#18181B] bg-[#FFFDF7] shadow-neo;
+  }
+
+  .neo-btn {
+    @apply inline-flex items-center justify-center rounded-xl border-2 border-[#18181B] font-bold shadow-neo-sm transition-all active:translate-x-[2px] active:translate-y-[2px] active:shadow-none disabled:cursor-not-allowed disabled:opacity-55;
+  }
+
+  .neo-pill {
+    @apply inline-flex items-center gap-1.5 rounded-full border-2 border-[#18181B] px-3.5 py-1.5 text-xs font-bold shadow-neo-sm transition-all;
+  }
+}
+
+.ticket-barcode {
+  background-image: repeating-linear-gradient(
+    90deg,
+    #18181B 0px,
+    #18181B 3px,
+    transparent 3px,
+    transparent 6px,
+    #18181B 6px,
+    #18181B 7px,
+    transparent 7px,
+    transparent 11px
+  );
+}
+
+.seat-held-other {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #F7C948,
+    #F7C948 6px,
+    #FDE68A 6px,
+    #FDE68A 12px
+  );
+}
